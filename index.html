@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>MAISON | Luxury Fashion & Editorial Boutique</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- 1. ANNOUNCEMENT BAR -->
+    <aside class="announcement-bar" role="banner">
+        FREE SHIPPING ON ORDERS ABOVE ₹999 — ELEVATE YOUR LUXURY STYLE TODAY
+    </aside>
+
+    <!-- 2. NAVBAR / HEADER -->
+    <header class="navbar">
+        <div class="container navbar-container">
+            <a href="#" class="brand-logo">MAISON<span>.</span></a>
+
+            <nav aria-label="Main Navigation">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#collections" class="nav-link">Collections</a></li>
+                    <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer (Out of <header> for fixed layering) -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#collections" class="nav-link">Collections</a></li>
+            <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <section class="hero-editorial" id="home">
+
+        <!-- Top Large Header Text -->
+        <div class="hero-background-text" aria-hidden="true">
+            <span>FEEL THE VIBES</span>
+        </div>
+
+        <!-- Ticker/Ticker Bar directly under header text -->
+        <div class="hero-stamp">
+            <div class="stamp-track">
+                <!-- First Group -->
+                <span>CATCH THE STYLE</span> <span class="star-icon">✦</span>
+                <span>CATCH THE STYLE</span> <span class="star-icon">✦</span>
+                <span>CATCH THE STYLE</span> <span class="star-icon">✦</span>
+                <span>CATCH THE STYLE</span> <span class="star-icon">✦</span>
+
+                <!-- Duplicate Group for Seamless Infinite Loop -->
+                <span>CATCH THE STYLE</span> <span class="star-icon">✦</span>
+                <span>CATCH THE STYLE</span> <span class="star-icon">✦</span>
+                <span>CATCH THE STYLE</span> <span class="star-icon">✦</span>
+                <span>CATCH THE STYLE</span> <span class="star-icon">✦</span>
+            </div>
+        </div>
+
+        <!-- Main Central Model Image -->
+        <div class="hero-model">
+            <img src="assets/images/hero.png" alt="Maison luxury fashion model">
+        </div>
+
+        <!-- Floating Cards with Miniatures -->
+        <div class="hero-floating-card hero-card-top">
+            <img src="assets/images/hero.png" alt="New Arrival Preview">
+            <span>New Arrival</span>
+        </div>
+
+        <div class="hero-floating-card hero-card-bottom">
+            <img src="assets/images/hero.png" alt="New Arrival Preview">
+            <span>New Arrival</span>
+        </div>
+
+        <!-- Bottom Left Text & CTA Content -->
+        <div class="hero-editorial-content">
+            <h1>Get ready for new<br>season with Loco</h1>
+            <p>
+                Loco brings something new this season, specially designed for every style you need.
+            </p>
+            <div class="hero-editorial-actions">
+                <a href="#collections" class="hero-btn hero-btn-primary">
+                    Explore Items
+                </a>
+            </div>
+        </div>
+
+        <!-- Vertical Dot Indicator on the Right -->
+        <div class="hero-dots-indicator" aria-hidden="true">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+    </section>
+
+    <!-- 5. PROMOTIONAL / FASHION BANNER -->
+    <section class="promo-banner" id="collections">
+        <img src="assets/images/tshirt.jpg"
+            alt="Fashion Campaign Banner" class="promo-bg" />
+        <div class="container">
+            <div class="promo-content reveal-on-scroll">
+                <span class="editorial-label">THE LATEST EDIT</span>
+                <h2 class="editorial-title promo-title">Make Every Moment Your Own.</h2>
+                <p class="promo-description">
+                    Discover our latest collection, designed for celebrations, special moments and
+                    everything in
+                    between.
+                </p>
+                <a href="#new-arrivals" class="btn btn-accent">Explore Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. WHY CHOOSE US -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="why-us-header reveal-on-scroll">
+                <span class="editorial-label">OUR PROMISE</span>
+                <h2 class="editorial-title" style="font-size: 2.5rem;">Designed With You In Mind.</h2>
+                <p style="color: var(--color-gray-text); font-weight: 300; margin-top: 0.8rem;">
+                    From the first stitch to the final detail, we believe great fashion should look beautiful, feel
+                    effortless and last beyond the moment.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item reveal-on-scroll">
+                    <i class="fa-solid fa-gem feature-icon"></i>
+                    <h3 class="feature-title">Premium Quality</h3>
+                    <p class="feature-text">Thoughtfully selected fabrics and attention to every detail.</p>
+                </div>
+
+                <div class="feature-item reveal-on-scroll">
+                    <i class="fa-solid fa-compass-drafting feature-icon"></i>
+                    <h3 class="feature-title">Modern Designs</h3>
+                    <p class="feature-text">Contemporary styles created for the modern woman.</p>
+                </div>
+
+                <div class="feature-item reveal-on-scroll">
+                    <i class="fa-solid fa-shield-heart feature-icon"></i>
+                    <h3 class="feature-title">Trusted Service</h3>
+                    <p class="feature-text">A shopping experience built around comfort, care and trust.</p>
+                </div>
+
+                <div class="feature-item reveal-on-scroll">
+                    <i class="fa-solid fa-bag-shopping feature-icon"></i>
+                    <h3 class="feature-title">Easy Shopping</h3>
+                    <p class="feature-text">Discover your favourite styles through a simple and seamless experience.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. ABOUT / BRAND STORY -->
+    <section class="about-section section-padding" id="about">
+        <div class="container">
+            <div class="about-editorial-grid">
+                <div class="about-image-stack reveal-on-scroll">
+
+                    <!-- BACKGROUND / MAIN VISUAL — VIDEO -->
+                    <video class="about-img-main about-main-video"
+                        autoplay
+                        muted
+                        loop
+                        playsinline
+                        preload="metadata">
+                        <source src="assets/videos/about-video.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+
+                    <!-- FOREGROUND / OVERLAPPING VISUAL — IMAGE -->
+                    <img src="assets/images/print-s.jpg"
+                        alt="Model posing in Maison attire" class="about-img-secondary" />
+
+                </div>
+
+                <div class="about-text-block reveal-on-scroll">
+                    <span class="editorial-label">OUR STORY</span>
+                    <h2 class="editorial-title about-title">Where Tradition Meets Modern Elegance.</h2>
+                    <p class="about-body">
+                        We believe fashion is more than what you wear — it is how you feel when you wear it.
+                    </p>
+                    <p class="about-body">
+                        Our collections are created for women who appreciate beautiful details, timeless elegance
+                        and modern expression. From carefully chosen fabrics to thoughtful designs, every piece is
+                        made to become a part of your special moments.
+                    </p>
+                    <p class="about-body" style="margin-bottom: 2.5rem;">
+                        With a passion for quality and a love for fashion, we continue to create styles that feel
+                        uniquely yours.
+                    </p>
+                    <a href="#new-arrivals" class="btn btn-primary">Discover Our Story</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CUSTOMER TESTIMONIALS -->
+    <section class="testimonials-section section-padding" id="testimonials">
+        <div class="container">
+            <div class="testimonials-header reveal-on-scroll">
+                <span class="editorial-label">REAL EXPERIENCE</span>
+                <h2 class="editorial-title" style="font-size: 2.5rem;">What Our Customers Say</h2>
+                <p style="color: var(--color-gray-text); font-weight: 300; margin-top: 0.8rem;">
+                    Real experiences. Real moments. Real love for the styles they chose.
+                </p>
+            </div>
+
+            <div class="carousel-container reveal-on-scroll">
+                <div class="carousel-track" id="carouselTrack">
+
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=300&auto=format&fit=crop"
+                            alt="Priya" class="testimonial-avatar" />
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <h3 class="testimonial-quote">“Absolutely Beautiful”</h3>
+                            <p style="color: var(--color-gray-text); font-weight: 300; margin-bottom: 1.5rem;">
+                                "The quality exceeded my expectations. The dress looked even more beautiful in
+                                person and the finishing was perfect."
+                            </p>
+                            <div class="testimonial-meta">
+                                <span class="testimonial-name">Priya</span>
+                                <span class="testimonial-location">Chennai</span>
+                                <span class="badge-verified"><i class="fa-solid fa-check"></i> Verified
+                                    Customer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=300&auto=format&fit=crop"
+                            alt="Ananya" class="testimonial-avatar" />
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <h3 class="testimonial-quote">“Perfect For My Special Day”</h3>
+                            <p style="color: var(--color-gray-text); font-weight: 300; margin-bottom: 1.5rem;">
+                                "I received so many compliments on my outfit. The design was elegant and the fitting
+                                was just perfect."
+                            </p>
+                            <div class="testimonial-meta">
+                                <span class="testimonial-name">Ananya</span>
+                                <span class="testimonial-location">Bengaluru</span>
+                                <span class="badge-verified"><i class="fa-solid fa-check"></i> Verified
+                                    Customer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=300&auto=format&fit=crop"
+                            alt="Meera" class="testimonial-avatar" />
+                        <div class="testimonial-content">
+                            <div class="testimonial-stars">★★★★★</div>
+                            <h3 class="testimonial-quote">“Quality You Can Feel”</h3>
+                            <p style="color: var(--color-gray-text); font-weight: 300; margin-bottom: 1.5rem;">
+                                "Beautiful fabric, elegant design and a wonderful overall experience. Definitely one
+                                of my favourite purchases."
+                            </p>
+                            <div class="testimonial-meta">
+                                <span class="testimonial-name">Meera</span>
+                                <span class="testimonial-location">Coimbatore</span>
+                                <span class="badge-verified"><i class="fa-solid fa-check"></i> Verified
+                                    Customer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="carousel-controls">
+                    <button class="carousel-btn" id="prevBtn" aria-label="Previous Testimonial"><i
+                            class="fa-solid fa-arrow-left"></i></button>
+                    <button class="carousel-btn" id="nextBtn" aria-label="Next Testimonial"><i
+                            class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. SHARE YOUR EXPERIENCE -->
+    <section class="share-experience section-padding" id="share-review">
+        <div class="container">
+            <div class="form-wrapper reveal-on-scroll">
+                <div class="form-header">
+                    <span class="editorial-label">COMMUNITY REVIEWS</span>
+                    <h2 class="editorial-title" style="font-size: 2.2rem;">Your Story Deserves To Be Shared.</h2>
+                    <p style="color: var(--color-gray-text); font-weight: 300; margin-top: 0.5rem; font-size: 0.9rem;">
+                        Loved your experience with us? Tell us what you think and inspire others to discover their
+                        next favourite style.
+                    </p>
+                </div>
+
+                <form id="reviewForm" novalidate>
+                    <div class="form-grid">
+                        <div class="form-group" id="group-name">
+                            <label class="form-label" for="rev-name">Your Name *</label>
+                            <input type="text" id="rev-name" class="form-input" placeholder="e.g. Maya Lin" required />
+                            <span class="error-text">Please enter your name</span>
+                        </div>
+
+                        <div class="form-group" id="group-city">
+                            <label class="form-label" for="rev-city">City *</label>
+                            <input type="text" id="rev-city" class="form-input" placeholder="e.g. Mumbai" required />
+                            <span class="error-text">Please enter your city</span>
+                        </div>
+
+                        <div class="form-group" id="group-rating">
+                            <label class="form-label" for="rev-rating">Star Rating *</label>
+                            <select id="rev-rating" class="form-select" required>
+                                <option value="">Select Rating</option>
+                                <option value="5">★★★★★ (5/5)</option>
+                                <option value="4">★★★★☆ (4/5)</option>
+                                <option value="3">★★★☆☆ (3/5)</option>
+                                <option value="2">★★☆☆☆ (2/5)</option>
+                                <option value="1">★☆☆☆☆ (1/5)</option>
+                            </select>
+                            <span class="error-text">Please select a star rating</span>
+                        </div>
+
+                        <div class="form-group" id="group-product">
+                            <label class="form-label" for="rev-product">Product Type *</label>
+                            <select id="rev-product" class="form-select" required>
+                                <option value="">Select Option</option>
+                                <option value="Saree">Saree</option>
+                                <option value="Kurti">Kurti</option>
+                                <option value="Dress">Dress</option>
+                                <option value="Bridal Wear">Bridal Wear</option>
+                                <option value="Party Wear">Party Wear</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <span class="error-text">Please select a product type</span>
+                        </div>
+
+                        <div class="form-group full-width" id="group-review">
+                            <label class="form-label" for="rev-text">Your Review *</label>
+                            <textarea id="rev-text" class="form-textarea" rows="4"
+                                placeholder="Share your experience with the outfit, fitting, and fabric quality..."
+                                required></textarea>
+                            <span class="error-text">Please enter your review text</span>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label class="form-label">Upload Your Photo (Optional)</label>
+                            <div class="file-upload-wrapper">
+                                <input type="file" id="rev-photo" accept="image/*" />
+                                <i class="fa-solid fa-cloud-arrow-up"
+                                    style="font-size: 1.5rem; margin-bottom: 0.5rem; color: var(--color-red);"></i>
+                                <p style="font-size: 0.8rem; color: var(--color-gray-text);" id="fileNameDisplay">
+                                    Click or drag image to upload review photo</p>
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width" style="margin-top: 1rem;">
+                            <button type="submit" class="btn btn-primary" style="width: 100%;"
+                                id="submitReviewBtn">Submit Review</button>
+                        </div>
+                    </div>
+                </form>
+
+                <div class="form-success-message" id="reviewSuccessMsg">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <h4>Thank you for sharing your experience.</h4>
+                    <p style="color: var(--color-gray-text); font-weight: 300;">Your review has been submitted and
+                        will appear after our team reviews it.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. FREQUENTLY ASKED QUESTIONS -->
+    <section class="faq-section section-padding">
+        <div class="container">
+            <div class="faq-header reveal-on-scroll">
+                <span class="editorial-label">HELP & INFORMATION</span>
+                <h2 class="editorial-title" style="font-size: 2.5rem;">Frequently Asked Questions</h2>
+                <p style="color: var(--color-gray-text); font-weight: 300; margin-top: 0.5rem;">
+                    Everything you need to know before your next favourite purchase.
+                </p>
+            </div>
+
+            <div class="faq-accordion reveal-on-scroll">
+
+                <div class="faq-item">
+                    <button class="faq-button">
+                        <span>1. How can I place an order?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Browse our collections, choose your favourite style and follow the available purchase
+                            instructions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-button">
+                        <span>2. How do I know which size to choose?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Please refer to our size information before placing your order. If you are unsure,
+                            contact our support team for assistance.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-button">
+                        <span>3. Do you offer returns or exchanges?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Our return and exchange options depend on the product and order. Please check our return
+                            policy for complete details.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-button">
+                        <span>4. How long does delivery take?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>Delivery times may vary depending on your location and order. You will receive the
+                            relevant delivery information after placing your order.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-button">
+                        <span>5. How can I contact you?</span>
+                        <i class="fa-solid fa-chevron-down faq-icon"></i>
+                    </button>
+                    <div class="faq-content">
+                        <p>You can reach us through the contact form or the contact details provided on our website.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. CONTACT US -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-side reveal-on-scroll">
+                    <span class="editorial-label">GET IN TOUCH</span>
+                    <h2 class="editorial-title contact-title">Let's Talk Fashion.</h2>
+                    <p class="contact-subtext">
+                        Have a question, need assistance or simply want to know more? We'd love to hear from you.
+                    </p>
+                    <ul class="contact-details">
+                        <li><i class="fa-solid fa-envelope"></i> concierge@maisonboutique.com</li>
+                        <li><i class="fa-solid fa-phone"></i> +91 (0) 44 2815 9000</li>
+                        <li><i class="fa-solid fa-location-dot"></i> Nungambakkam High Road, Chennai, TN</li>
+                    </ul>
+                </div>
+
+                <div class="contact-form-side reveal-on-scroll">
+                    <form id="contactForm"
+                        style="background: var(--color-gray-light); padding: 3rem; border: 1px solid var(--color-gray-border);"
+                        novalidate>
+                        <div class="form-group" style="margin-bottom: 1.5rem;" id="cgroup-name">
+                            <label class="form-label" for="c-name">Your Name *</label>
+                            <input type="text" id="c-name" class="form-input" placeholder="Enter your full name"
+                                required />
+                            <span class="error-text">Please enter your name</span>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1.5rem;" id="cgroup-email">
+                            <label class="form-label" for="c-email">Email Address *</label>
+                            <input type="email" id="c-email" class="form-input" placeholder="name@domain.com"
+                                required />
+                            <span class="error-text">Please enter a valid email address</span>
+                        </div>
+
+                        <div class="form-group" style="margin-bottom: 1.5rem;" id="cgroup-message">
+                            <label class="form-label" for="c-msg">Your Message *</label>
+                            <textarea id="c-msg" class="form-textarea" rows="5" placeholder="Write your query here..."
+                                required></textarea>
+                            <span class="error-text">Please enter your message</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;" id="contactSubmitBtn">Send
+                            Message</button>
+                    </form>
+
+                    <div class="form-success-message" id="contactSuccessMsg" style="margin-top: 0;">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <h4>Message Sent Successfully.</h4>
+                        <p style="color: var(--color-gray-text); font-weight: 300;">Thank you for reaching out.
+                            We'll get back to you soon.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- 12. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="brand-logo" style="color: var(--color-white);">MAISON<span>.</span></a>
+                    <p>Timeless styles. Modern elegance. Made for moments that matter.</p>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Customer Care</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-heading">Follow Us</h4>
+                    <p style="font-size: 0.85rem; color: rgba(255,255,255,0.6); font-weight: 300; margin-bottom: 1rem;">
+                        Join our visual narrative on social platforms.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Instagram"><i
+                                class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Facebook"><i
+                                class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Pinterest"><i
+                                class="fa-brands fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>© 2026 MAISON Haute Couture Boutique. All Rights Reserved.</div>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#" style="color: inherit;">Privacy Policy</a>
+                    <a href="#" style="color: inherit;">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

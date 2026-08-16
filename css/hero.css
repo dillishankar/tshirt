@@ -1,0 +1,409 @@
+/* =========================================================
+   MAISON — HERO SECTION (Red, Black & White Theme)
+   ========================================================= */
+
+.hero-editorial {
+    position: relative;
+    width: 100%;
+    height: clamp(620px, 85vh, 800px);
+    min-height: 620px;
+
+    /* Updated Background Gradient: Red, Black, Deep tones */
+    background: linear-gradient(135deg, 
+            #8B0000 0%, 
+            #5A0000 40%, 
+            #2B0000 70%, 
+            #111111 100%);
+
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* =========================================================
+   1. TOP TITLE — FEEL THE VIBES
+   ========================================================= */
+
+.hero-background-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: clamp(85px, 12vw, 130px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #FFFFFF;
+
+    z-index: 2;
+    overflow: hidden;
+}
+
+.hero-background-text span {
+    display: block;
+
+    width: 100%;
+    padding: 0 1rem;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(3.5rem, 9vw, 9rem);
+    font-weight: 900;
+
+    line-height: 0.9;
+    letter-spacing: -0.05em;
+    text-align: center;
+
+    color: #000000;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   2. SEAMLESS INFINITE TICKER (Behind Model)
+   ========================================================= */
+
+.hero-stamp {
+    position: absolute;
+
+    top: clamp(85px, 12vw, 130px);
+    left: 0;
+
+    width: 100%;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+
+    background: #000000;
+    overflow: hidden;
+
+    z-index: 5;
+    padding: 0;
+}
+
+.stamp-track {
+    display: flex;
+    align-items: center;
+
+    width: max-content;
+    white-space: nowrap;
+
+    gap: 1.5rem;
+
+    animation: heroStampMove 12s linear infinite;
+    will-change: transform;
+}
+
+.stamp-track span {
+    flex-shrink: 0;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 700;
+
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+
+    color: #FFFFFF;
+    white-space: nowrap;
+}
+
+.stamp-track .star-icon {
+    color: #FF2E2E; /* Matching Red Accent Star */
+    font-size: 0.85rem;
+}
+
+/* Smooth loop keyframe translating exactly -50% */
+@keyframes heroStampMove {
+    0% {
+        transform: translate3d(0, 0, 0);
+    }
+    100% {
+        transform: translate3d(-50%, 0, 0);
+    }
+}
+
+/* =========================================================
+   3. CENTRAL MODEL
+   ========================================================= */
+
+.hero-model {
+    position: absolute;
+
+    left: 50%;
+    top: 0;
+
+    transform: translateX(-50%);
+
+    width: auto;
+    height: 100%;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+
+    z-index: 6;
+
+    pointer-events: none;
+}
+
+.hero-model img {
+    display: block;
+
+    width: auto;
+    height: 100%;
+
+    max-width: none;
+    object-fit: contain;
+
+    filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.4));
+}
+
+/* =========================================================
+   4. BOTTOM LEFT CONTENT
+   ========================================================= */
+
+.hero-editorial-content {
+    position: absolute;
+
+    left: 5%;
+    bottom: 8%;
+
+    z-index: 9;
+
+    width: min(380px, 35vw);
+
+    color: #FFFFFF;
+}
+
+.hero-editorial-content h1 {
+    margin: 0 0 0.8rem;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    font-weight: 700;
+
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+
+    color: #FFFFFF;
+}
+
+.hero-editorial-content p {
+    margin: 0 0 1.2rem;
+
+    max-width: 320px;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.hero-editorial-actions {
+    display: flex;
+    align-items: center;
+}
+
+.hero-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 38px;
+
+    padding: 0.6rem 1.4rem;
+
+    background: #000000;
+    color: #FFFFFF;
+
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition:
+        transform 180ms ease,
+        background-color 180ms ease,
+        color 180ms ease;
+}
+
+.hero-btn-primary:hover {
+    background: #FFFFFF;
+    color: #000000;
+
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   5. FLOATING MINI CARDS
+   ========================================================= */
+
+.hero-floating-card {
+    position: absolute;
+
+    z-index: 10;
+
+    width: 125px;
+
+    padding: 6px;
+
+    background: rgba(0, 0, 0, 0.4);
+
+    border: 1.5px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(6px);
+
+    text-align: center;
+
+    animation: heroCardFloat 4s ease-in-out infinite;
+}
+
+.hero-floating-card img {
+    display: block;
+
+    width: 100%;
+    height: 70px;
+
+    object-fit: cover;
+
+    border-radius: 5px;
+}
+
+.hero-floating-card span {
+    display: block;
+
+    margin-top: 5px;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.65rem;
+    font-weight: 600;
+
+    line-height: 1;
+
+    color: #FFFFFF;
+}
+
+.hero-card-top {
+    top: 35%;
+    left: 28%;
+}
+
+.hero-card-bottom {
+    right: 18%;
+    bottom: 10%;
+
+    animation-delay: -2s;
+}
+
+@keyframes heroCardFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* =========================================================
+   6. RIGHT SIDE DOTS
+   ========================================================= */
+
+.hero-dots-indicator {
+    position: absolute;
+
+    right: 2.5%;
+    top: 55%;
+
+    transform: translateY(-50%);
+
+    z-index: 10;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.hero-dots-indicator .dot {
+    display: block;
+
+    width: 6px;
+    height: 6px;
+
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+}
+
+.hero-dots-indicator .dot.active {
+    height: 20px;
+
+    background: #FFFFFF;
+    border-radius: 999px;
+}
+
+/* =========================================================
+   7. RESPONSIVE MEDIA QUERIES
+   ========================================================= */
+
+@media (max-width: 900px) {
+    .hero-editorial {
+        height: 680px;
+    }
+
+    .hero-card-top {
+        left: 10%;
+        top: 32%;
+    }
+
+    .hero-card-bottom {
+        right: 8%;
+        bottom: 10%;
+    }
+
+    .hero-editorial-content {
+        left: 5%;
+        bottom: 6%;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero-editorial {
+        height: 620px;
+    }
+
+    .hero-background-text {
+        height: 75px;
+    }
+
+    .hero-stamp {
+        top: 75px;
+        height: 34px;
+    }
+
+    .hero-floating-card {
+        width: 95px;
+    }
+
+    .hero-floating-card img {
+        height: 52px;
+    }
+
+    .hero-editorial-content h1 {
+        font-size: 1.6rem;
+    }
+
+    .hero-editorial-content p {
+        font-size: 0.72rem;
+    }
+}

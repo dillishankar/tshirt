@@ -1,0 +1,268 @@
+/* =========================================================
+   MAISON — NAVBAR ONLY
+   Premium centered pill navigation
+   Red #FF0000 / Black #000000 / White #FFFFFF
+   Responsive: Desktop / Tablet / Mobile
+   ========================================================= */
+
+/* ---------- Desktop Navbar ---------- */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: #FFFFFF;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* Keep logo left + navigation perfectly centered */
+.navbar-container {
+    position: relative;
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Center the pill independently of the logo width */
+.navbar nav {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Navigation pill */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    margin: 0;
+    padding: 5px;
+    list-style: none;
+
+    background: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.07);
+    border-radius: 999px;
+
+    box-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.08),
+        0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* Individual links */
+.nav-menu .nav-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 46px;
+    padding: 0.72rem 1.28rem;
+
+    border-radius: 999px;
+
+    background: transparent;
+    color: #000000;
+
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    text-transform: none;
+    white-space: nowrap;
+
+    text-decoration: none;
+
+    transition:
+        background-color 180ms ease,
+        color 180ms ease,
+        transform 180ms ease,
+        box-shadow 180ms ease;
+}
+
+/* Remove previous underline animation */
+.nav-menu .nav-link::after {
+    display: none !important;
+    content: none;
+}
+
+/* IMPORTANT: No default active/highlight state */
+.nav-menu .nav-link.active {
+    background: transparent;
+    color: #000000;
+    box-shadow: none;
+    transform: none;
+}
+
+/* Black + white hover */
+.nav-menu .nav-link:hover,
+.nav-menu .nav-link:focus-visible,
+.nav-menu .nav-link.active:hover {
+    background: #000000;
+    color: #FFFFFF;
+    box-shadow: none;
+    transform: none;
+    outline: none;
+}
+
+/* Keyboard focus */
+.nav-menu .nav-link:focus-visible {
+    box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.22);
+}
+
+/* ---------- Mobile Elements Default Display ---------- */
+
+.hamburger-btn,
+.mobile-menu {
+    display: none;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 768px) {
+
+    .navbar-container {
+        min-height: 74px;
+    }
+
+    /* Desktop pill disappears on mobile */
+    .navbar nav {
+        display: none !important;
+    }
+
+    /* Hamburger button container */
+    .hamburger-btn {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 5px;
+
+        width: 44px;
+        height: 44px;
+        margin-left: auto;
+        padding: 0;
+
+        background: #F5F5F5;
+        border: 1px solid rgba(0, 0, 0, 0.08);
+        border-radius: 50%;
+
+        cursor: pointer;
+        transition: background-color 180ms ease, transform 180ms ease;
+    }
+
+    .hamburger-btn:hover {
+        background: #EAEAEA;
+    }
+
+    /* Individual 3 lines styling */
+    .hamburger-btn span {
+        display: block;
+        width: 20px;
+        height: 2px;
+        background: #000000;
+        border-radius: 999px;
+        transition: transform 200ms ease, opacity 200ms ease;
+    }
+
+    /* X Icon Animation when active */
+    .hamburger-btn.active span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .hamburger-btn.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger-btn.active span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Mobile Menu Overlay Fix */
+    .mobile-menu {
+        display: flex !important;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+
+        position: fixed;
+        top: 74px;
+        left: 0;
+        width: 100vw;
+        height: calc(100vh - 74px);
+        background: #FFFFFF;
+
+        z-index: 9999;
+
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+
+        transition: opacity 300ms ease, visibility 300ms ease;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+    /* Open State Triggered by JavaScript */
+    .mobile-menu.active {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+    }
+
+    .mobile-nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1.5rem;
+        padding: 0;
+        list-style: none;
+        margin: 0;
+        width: 100%;
+    }
+
+    .mobile-menu .nav-link {
+        display: block;
+        padding: 0.8rem 1.8rem;
+        font-family: 'Outfit', sans-serif;
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #000000;
+        background: transparent;
+        border-radius: 999px;
+        text-decoration: none;
+        transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    .mobile-menu .nav-link:hover,
+    .mobile-menu .nav-link:focus-visible {
+        background: #000000;
+        color: #FFFFFF;
+        outline: none;
+    }
+}
+
+/* ---------- Small Mobile ---------- */
+
+@media (max-width: 480px) {
+
+    .navbar-container {
+        min-height: 68px;
+    }
+
+    .brand-logo {
+        font-size: 1.5rem;
+        letter-spacing: 0.06em;
+    }
+
+    .hamburger-btn {
+        width: 42px;
+        height: 42px;
+    }
+
+    .mobile-menu {
+        top: 68px;
+        height: calc(100vh - 68px);
+    }
+}
