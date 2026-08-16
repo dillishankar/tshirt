@@ -9,14 +9,22 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
     <!-- Main CSS -->
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/nav.css" />
     <link rel="stylesheet" href="css/hero.css" />
 
+    <link rel="stylesheet" href="css/notification-popup.css">
+
     <!-- Main JavaScript -->
     <script src="js/script.js" defer></script>
+    <script src="js/notification-popup.js" defer></script>
 
 </head>
 
@@ -36,10 +44,11 @@
                 <ul class="nav-menu">
                     <li><a href="#home" class="nav-link active">Home</a></li>
                     <li><a href="#collections" class="nav-link">Collections</a></li>
-                    <li><a href="#new-arrivals" class="nav-link">New Arrivals</a></li>
                     <li><a href="#about" class="nav-link">About</a></li>
                     <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#share-review" class="nav-link">FeedBack</a></li>
                     <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li><a href="#admin" class="nav-link">Admin</a></li>
                 </ul>
             </nav>
 
@@ -110,7 +119,7 @@
                 Loco brings something new this season, specially designed for every style you need.
             </p>
             <div class="hero-editorial-actions">
-                <a href="#collections" class="hero-btn hero-btn-primary">
+                <a href="collections.html" class="hero-btn hero-btn-primary">
                     Explore Items
                 </a>
             </div>
@@ -125,10 +134,37 @@
 
     </section>
 
+    <!-- MAISON STYLE NOTIFICATION
+     Place this immediately before </body> in index.html.
+-->
+    <div class="maison-order-notification" id="maisonOrderNotification" aria-hidden="true">
+        <button class="maison-notification-close" id="maisonNotificationClose" type="button"
+            aria-label="Close notification">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="maison-notification-icon" aria-hidden="true">
+            <span class="maison-notification-icon-ring"></span>
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+        <div class="maison-notification-content">
+            <span class="maison-notification-label">A LITTLE STYLE AWAITS</span>
+            <h3>Find Your Next Favourite.</h3>
+            <p>Discover our latest collection and get your favourite style directly through WhatsApp.</p>
+
+            <a class="maison-notification-action" id="maisonNotificationAction"
+                href="https://wa.me/919999999999?text=Hi%20MAISON,%20I%20want%20to%20explore%20your%20latest%20collection."
+                target="_blank" rel="noopener">
+                GET YOUR STYLE
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+
     <!-- 5. PROMOTIONAL / FASHION BANNER -->
     <section class="promo-banner" id="collections">
-        <img src="assets/images/tshirt.jpg"
-            alt="Fashion Campaign Banner" class="promo-bg" />
+        <img src="assets/images/tshirt.jpg" alt="Fashion Campaign Banner" class="promo-bg" />
         <div class="container">
             <div class="promo-content reveal-on-scroll">
                 <span class="editorial-label">THE LATEST EDIT</span>
@@ -138,7 +174,7 @@
                     everything in
                     between.
                 </p>
-                <a href="#new-arrivals" class="btn btn-accent">Explore Collection</a>
+                <a href="collections.html" class="btn btn-accent">Explore Collection</a>
             </div>
         </div>
     </section>
@@ -191,19 +227,14 @@
                 <div class="about-image-stack reveal-on-scroll">
 
                     <!-- BACKGROUND / MAIN VISUAL — VIDEO -->
-                    <video class="about-img-main about-main-video"
-                        autoplay
-                        muted
-                        loop
-                        playsinline
-                        preload="metadata">
+                    <video class="about-img-main about-main-video" autoplay muted loop playsinline preload="metadata">
                         <source src="assets/videos/about-video.mp4" type="video/mp4">
                         Your browser does not support the video tag.
                     </video>
 
                     <!-- FOREGROUND / OVERLAPPING VISUAL — IMAGE -->
-                    <img src="assets/images/print-s.jpg"
-                        alt="Model posing in Maison attire" class="about-img-secondary" />
+                    <img src="assets/images/print-s.jpg" alt="Model posing in Maison attire"
+                        class="about-img-secondary" />
 
                 </div>
 
@@ -574,10 +605,10 @@
                     <div class="social-links">
                         <a href="#" class="social-icon" aria-label="Instagram"><i
                                 class="fa-brands fa-instagram"></i></a>
-                        <a href="#" class="social-icon" aria-label="Facebook"><i
-                                class="fa-brands fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon" aria-label="Pinterest"><i
-                                class="fa-brands fa-pinterest-p"></i></a>
+                        <a href="#" class="social-icon" aria-label="Whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="mailto:concierge@maisonboutique.com" class="social-icon" aria-label="Email">
+                            <i class="fa-solid fa-envelope"></i>
+                        </a>
                     </div>
                 </div>
             </div>
